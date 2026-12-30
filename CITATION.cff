@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: "ARC in 5 KB"
+message: "If you use this solver or its evaluation results, please cite the software as shown below."
+authors:
+  - family-names: Li
+    given-names: Tianyi
+    website: "https://shphoebus.github.io/"
+date-released: "2026-12-30"
+repository-code: "https://github.com/ShPhoebus/arc-5kb"
+url: "https://github.com/ShPhoebus/arc-5kb"
+commit: "ea81d3ac33070881cb7cbb58ffe30d1c99b5165b"

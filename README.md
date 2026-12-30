@@ -1,8 +1,10 @@
 # ARC in 5 KB
 
+By **[Tianyi Li](https://shphoebus.github.io/)** · [How to cite](#citation) · [中文说明](#中文说明)
+
 **422 lines of Python · 4,978 bytes compressed · 140 selected ARC-GEN task families**
 
-[中文说明](#中文说明) · [Readable code](readable.py) · [Compact source](solver.py) · [ZIP app](solver.pyz) · [Scores by task](scores.csv)
+[Readable code](readable.py) · [Compact source](solver.py) · [ZIP app](solver.pyz) · [Scores by task](scores.csv)
 
 Can one small program pick the right transformation from a single grid? In this experiment the solver sees **only the input grid**. It gets no task ID, examples, filenames or generator state. GPT-6.3 Astra helped write and test the rules. At inference time the program uses Python and NumPy, with no model calls.
 
@@ -50,7 +52,25 @@ Compare the generated `rerun/scores.csv` and `rerun/summary.json` with [scores.c
 
 The [manifest](frozen.json) and [seed](seed.txt) fix the generator IDs, program hashes and sampling setup. In the CSV, `distinct` counts unique valid inputs within each family. The `fresh` columns further exclude that family's public fixtures and a separately seeded reference set of up to 2,575 development draws. This filter checks input overlap within a family. It does not hold out entire rules.
 
+## Citation
+
+If you use the solver or report these results, please cite the software. The [evaluated revision](https://github.com/ShPhoebus/arc-5kb/tree/ea81d3ac33070881cb7cbb58ffe30d1c99b5165b) contains the code and data for the 700,000 draws.
+
+```bibtex
+@software{li2026arc5kb,
+  author = {Li, Tianyi},
+  title  = {{ARC} in 5 {KB}},
+  year   = {2026},
+  url    = {https://github.com/ShPhoebus/arc-5kb},
+  note   = {Software, commit ea81d3a}
+}
+```
+
+[Author's homepage](https://shphoebus.github.io/) · [Citation metadata](CITATION.cff)
+
 ## 中文说明
+
+作者 [Tianyi Li](https://shphoebus.github.io/) · [引用本项目（BibTeX）](#citation)
 
 这个实验的起点是翁家翌的 [Heuristic Learning](https://trinkle23897.github.io/beating-neural-nets/)。如果只给程序一张方格图，拿掉题号和例题，几 KB 的代码能装下多少种解法？
 
