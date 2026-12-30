@@ -1,6 +1,6 @@
 # ARC in 5 KB
 
-By **[Tianyi Li](https://shphoebus.github.io/)** · [How to cite](#citation) · [中文说明](#中文说明)
+By **Tianyi Li** · [How to cite](#citation)
 
 **422 lines of Python · 4,978 bytes compressed · 140 selected ARC-GEN task families**
 
@@ -66,21 +66,7 @@ If you use the solver or report these results, please cite the software. The [ev
 }
 ```
 
-[Author's homepage](https://shphoebus.github.io/) · [Citation metadata](CITATION.cff)
-
-## 中文说明
-
-作者 [Tianyi Li](https://shphoebus.github.io/) · [引用本项目（BibTeX）](#citation)
-
-这个实验的起点是翁家翌的 [Heuristic Learning](https://trinkle23897.github.io/beating-neural-nets/)。如果只给程序一张方格图，拿掉题号和例题，几 KB 的代码能装下多少种解法？
-
-我用 GPT-6.3 Astra 辅助编写和调试了这个程序。运行时只用 Python 和 NumPy。它先看图有多大、有哪些颜色、方块在哪儿，再从写好的规则里选一条，完成下落、镜像、复制、裁剪或着色。
-
-[可读版](readable.py)去掉空行和注释是 **422 行**。[紧凑版源码](solver.py)有 12,837 字节，[压缩后的可执行文件](solver.pyz)有 **4,978 字节**，不含 Python、NumPy 和评测工具。
-
-开发时预选了 **140 类 ARC-GEN 题型**，每类随机出 5,000 次，尺寸和每一格都对才计分。70 万次里答对了 **699,937 次（99.991%）**。119 类全对，11 类只差一次，最低的一类也有 99.68%。这里测的是已知题型的新样本，无法据此判断程序在陌生题型上的表现。这组数字不用于 ARC-AGI 官方排名。
-
-安装依赖后，运行 `python audit.py` 可以快速检查程序和记录。运行 `python evaluate.py --out rerun` 可复现整套测试。上面的命令可以直接复制。
+[Citation metadata](CITATION.cff)
 
 ## Credits
 
