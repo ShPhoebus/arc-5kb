@@ -1,0 +1,576 @@
+{
+  "upstream": "a15cbdb44c776610aeeb9f487a06af875d3d0878",
+  "samples_per_family": 5000,
+  "solvers": {
+    "solver.pyz": {
+      "bytes": 4978,
+      "sha256": "04aec844e0a9c346b05507cd6261c6bf29607f6f9c7aab10d4f6bd9258fbfda2"
+    },
+    "solver.py": {
+      "bytes": 12837,
+      "sha256": "c926d1543b37dae4c1017540f7160b3e2dafb6105b3cdc8a78598bde2a6f7a7f"
+    }
+  },
+  "families": [
+    {
+      "ordinal": 1,
+      "task": "007bbfb7"
+    },
+    {
+      "ordinal": 3,
+      "task": "017c7c7b"
+    },
+    {
+      "ordinal": 6,
+      "task": "0520fde7"
+    },
+    {
+      "ordinal": 10,
+      "task": "08ed6ac7"
+    },
+    {
+      "ordinal": 14,
+      "task": "0b148d64"
+    },
+    {
+      "ordinal": 15,
+      "task": "0ca9ddb6"
+    },
+    {
+      "ordinal": 16,
+      "task": "0d3d703e"
+    },
+    {
+      "ordinal": 24,
+      "task": "178fcbfb"
+    },
+    {
+      "ordinal": 26,
+      "task": "1b2d62fb"
+    },
+    {
+      "ordinal": 31,
+      "task": "1cf80156"
+    },
+    {
+      "ordinal": 32,
+      "task": "1e0a9b12"
+    },
+    {
+      "ordinal": 33,
+      "task": "1e32b0e9"
+    },
+    {
+      "ordinal": 38,
+      "task": "1fad071e"
+    },
+    {
+      "ordinal": 39,
+      "task": "2013d3e2"
+    },
+    {
+      "ordinal": 40,
+      "task": "2204b7a8"
+    },
+    {
+      "ordinal": 41,
+      "task": "22168020"
+    },
+    {
+      "ordinal": 43,
+      "task": "2281f1f4"
+    },
+    {
+      "ordinal": 45,
+      "task": "22eb0ac0"
+    },
+    {
+      "ordinal": 47,
+      "task": "23581191"
+    },
+    {
+      "ordinal": 57,
+      "task": "28bf18c6"
+    },
+    {
+      "ordinal": 60,
+      "task": "29c11459"
+    },
+    {
+      "ordinal": 61,
+      "task": "29ec7d0e"
+    },
+    {
+      "ordinal": 63,
+      "task": "2bee17df"
+    },
+    {
+      "ordinal": 67,
+      "task": "2dee498d"
+    },
+    {
+      "ordinal": 70,
+      "task": "32597951"
+    },
+    {
+      "ordinal": 72,
+      "task": "3428a4f5"
+    },
+    {
+      "ordinal": 73,
+      "task": "3618c87e"
+    },
+    {
+      "ordinal": 78,
+      "task": "3906de3d"
+    },
+    {
+      "ordinal": 81,
+      "task": "3aa6fb7a"
+    },
+    {
+      "ordinal": 82,
+      "task": "3ac3eb23"
+    },
+    {
+      "ordinal": 83,
+      "task": "3af2c5a8"
+    },
+    {
+      "ordinal": 84,
+      "task": "3bd67248"
+    },
+    {
+      "ordinal": 85,
+      "task": "3bdb4ada"
+    },
+    {
+      "ordinal": 91,
+      "task": "3f7978a0"
+    },
+    {
+      "ordinal": 108,
+      "task": "46f33fce"
+    },
+    {
+      "ordinal": 111,
+      "task": "48d8fb45"
+    },
+    {
+      "ordinal": 113,
+      "task": "496994bd"
+    },
+    {
+      "ordinal": 115,
+      "task": "4be741c5"
+    },
+    {
+      "ordinal": 116,
+      "task": "4c4377d9"
+    },
+    {
+      "ordinal": 125,
+      "task": "543a7ed5"
+    },
+    {
+      "ordinal": 135,
+      "task": "5bd6f4ac"
+    },
+    {
+      "ordinal": 144,
+      "task": "6430c8c4"
+    },
+    {
+      "ordinal": 146,
+      "task": "662c240a"
+    },
+    {
+      "ordinal": 149,
+      "task": "6773b310"
+    },
+    {
+      "ordinal": 150,
+      "task": "67a3c6ac"
+    },
+    {
+      "ordinal": 155,
+      "task": "68b16354"
+    },
+    {
+      "ordinal": 161,
+      "task": "6cdd2623"
+    },
+    {
+      "ordinal": 164,
+      "task": "6d0aefbc"
+    },
+    {
+      "ordinal": 167,
+      "task": "6e02f1e3"
+    },
+    {
+      "ordinal": 171,
+      "task": "6f8cd79b"
+    },
+    {
+      "ordinal": 176,
+      "task": "7447852a"
+    },
+    {
+      "ordinal": 177,
+      "task": "7468f01a"
+    },
+    {
+      "ordinal": 180,
+      "task": "75b8110e"
+    },
+    {
+      "ordinal": 181,
+      "task": "760b3cac"
+    },
+    {
+      "ordinal": 197,
+      "task": "82819916"
+    },
+    {
+      "ordinal": 211,
+      "task": "8d5021e8"
+    },
+    {
+      "ordinal": 214,
+      "task": "8e5a5113"
+    },
+    {
+      "ordinal": 218,
+      "task": "90c28cc7"
+    },
+    {
+      "ordinal": 227,
+      "task": "94f9d214"
+    },
+    {
+      "ordinal": 231,
+      "task": "963e52fc"
+    },
+    {
+      "ordinal": 235,
+      "task": "995c5fa3"
+    },
+    {
+      "ordinal": 236,
+      "task": "99b1bc43"
+    },
+    {
+      "ordinal": 241,
+      "task": "9dfd6313"
+    },
+    {
+      "ordinal": 242,
+      "task": "9ecd008a"
+    },
+    {
+      "ordinal": 248,
+      "task": "a3df8b1e"
+    },
+    {
+      "ordinal": 257,
+      "task": "a68b268e"
+    },
+    {
+      "ordinal": 258,
+      "task": "a699fb00"
+    },
+    {
+      "ordinal": 267,
+      "task": "aabf363d"
+    },
+    {
+      "ordinal": 269,
+      "task": "ac0a08a4"
+    },
+    {
+      "ordinal": 270,
+      "task": "ae3edfdc"
+    },
+    {
+      "ordinal": 274,
+      "task": "b0c4d837"
+    },
+    {
+      "ordinal": 292,
+      "task": "ba26e723"
+    },
+    {
+      "ordinal": 294,
+      "task": "bb43febb"
+    },
+    {
+      "ordinal": 295,
+      "task": "bbc9ae5d"
+    },
+    {
+      "ordinal": 296,
+      "task": "bc1d5164"
+    },
+    {
+      "ordinal": 297,
+      "task": "bd4472b8"
+    },
+    {
+      "ordinal": 298,
+      "task": "bda2d7a6"
+    },
+    {
+      "ordinal": 299,
+      "task": "bdad9b1f"
+    },
+    {
+      "ordinal": 301,
+      "task": "beb8660c"
+    },
+    {
+      "ordinal": 303,
+      "task": "c1d99e64"
+    },
+    {
+      "ordinal": 305,
+      "task": "c3f564a4"
+    },
+    {
+      "ordinal": 312,
+      "task": "c9f8e694"
+    },
+    {
+      "ordinal": 313,
+      "task": "caa06a1f"
+    },
+    {
+      "ordinal": 316,
+      "task": "cdecee7f"
+    },
+    {
+      "ordinal": 317,
+      "task": "ce22a75a"
+    },
+    {
+      "ordinal": 320,
+      "task": "ce9e57f2"
+    },
+    {
+      "ordinal": 321,
+      "task": "cf98881b"
+    },
+    {
+      "ordinal": 332,
+      "task": "d406998b"
+    },
+    {
+      "ordinal": 347,
+      "task": "dae9d2b5"
+    },
+    {
+      "ordinal": 351,
+      "task": "dc0a314f"
+    },
+    {
+      "ordinal": 360,
+      "task": "e3497940"
+    },
+    {
+      "ordinal": 362,
+      "task": "e48d4e1a"
+    },
+    {
+      "ordinal": 372,
+      "task": "e98196ab"
+    },
+    {
+      "ordinal": 376,
+      "task": "eb281b96"
+    },
+    {
+      "ordinal": 377,
+      "task": "eb5a1d5d"
+    },
+    {
+      "ordinal": 384,
+      "task": "f25fbde4"
+    },
+    {
+      "ordinal": 385,
+      "task": "f25ffba3"
+    },
+    {
+      "ordinal": 386,
+      "task": "f2829549"
+    },
+    {
+      "ordinal": 391,
+      "task": "f8b3ba0a"
+    },
+    {
+      "ordinal": 393,
+      "task": "f8ff0b80"
+    },
+    {
+      "ordinal": 395,
+      "task": "fafffa47"
+    },
+    {
+      "ordinal": 398,
+      "task": "feca6190"
+    },
+    {
+      "ordinal": 400,
+      "task": "ff805c23"
+    },
+    {
+      "ordinal": 401,
+      "task": "00576224"
+    },
+    {
+      "ordinal": 413,
+      "task": "0c9aba6e"
+    },
+    {
+      "ordinal": 436,
+      "task": "17cae0c1"
+    },
+    {
+      "ordinal": 449,
+      "task": "1c0d0a4b"
+    },
+    {
+      "ordinal": 452,
+      "task": "1d398264"
+    },
+    {
+      "ordinal": 462,
+      "task": "21f83797"
+    },
+    {
+      "ordinal": 497,
+      "task": "31d5ba1a"
+    },
+    {
+      "ordinal": 507,
+      "task": "34b99a2b"
+    },
+    {
+      "ordinal": 512,
+      "task": "3979b1a8"
+    },
+    {
+      "ordinal": 535,
+      "task": "46c35fc7"
+    },
+    {
+      "ordinal": 549,
+      "task": "506d28a5"
+    },
+    {
+      "ordinal": 552,
+      "task": "50c07299"
+    },
+    {
+      "ordinal": 554,
+      "task": "5207a7b5"
+    },
+    {
+      "ordinal": 571,
+      "task": "59341089"
+    },
+    {
+      "ordinal": 573,
+      "task": "5ad8a7c0"
+    },
+    {
+      "ordinal": 577,
+      "task": "5b6cbef5"
+    },
+    {
+      "ordinal": 595,
+      "task": "66e6c45b"
+    },
+    {
+      "ordinal": 596,
+      "task": "66f2d22f"
+    },
+    {
+      "ordinal": 600,
+      "task": "68b67ca3"
+    },
+    {
+      "ordinal": 618,
+      "task": "72207abc"
+    },
+    {
+      "ordinal": 620,
+      "task": "73182012"
+    },
+    {
+      "ordinal": 623,
+      "task": "759f3fd3"
+    },
+    {
+      "ordinal": 645,
+      "task": "833966f4"
+    },
+    {
+      "ordinal": 710,
+      "task": "9f27f097"
+    },
+    {
+      "ordinal": 719,
+      "task": "a406ac07"
+    },
+    {
+      "ordinal": 726,
+      "task": "a8610ef7"
+    },
+    {
+      "ordinal": 731,
+      "task": "aaef0977"
+    },
+    {
+      "ordinal": 752,
+      "task": "b4a43f3b"
+    },
+    {
+      "ordinal": 773,
+      "task": "be03b35f"
+    },
+    {
+      "ordinal": 793,
+      "task": "ca8de6ea"
+    },
+    {
+      "ordinal": 803,
+      "task": "d19f7514"
+    },
+    {
+      "ordinal": 832,
+      "task": "e133d23d"
+    },
+    {
+      "ordinal": 837,
+      "task": "e345f17b"
+    },
+    {
+      "ordinal": 843,
+      "task": "e45ef808"
+    },
+    {
+      "ordinal": 849,
+      "task": "e633a9e5"
+    },
+    {
+      "ordinal": 870,
+      "task": "ed74f2f2"
+    },
+    {
+      "ordinal": 884,
+      "task": "f45f5ca7"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "above_99": 140,
+  "all_correct": 119,
+  "distinct": 528290,
+  "distinct_hits": 528235,
+  "families": 140,
+  "fresh": 498992,
+  "fresh_hits": 498940,
+  "generator_errors": 3,
+  "hits": 699937,
+  "min_hits": 4984,
+  "n": 5000,
+  "numpy": "2.3.3",
+  "public": 610,
+  "public_hits": 610,
+  "python": "3.13.5",
+  "seed": 197541810007692,
+  "trials": 700000
+}
